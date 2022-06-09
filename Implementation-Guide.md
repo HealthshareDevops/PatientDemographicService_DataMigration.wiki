@@ -1,12 +1,16 @@
 ### Databases
->  Source Database: Message Audit Database 
+>  **Source Database**: Message Audit Database 
 > > Dev - SQL-D-001, MCP_MessageAudit_D
 
 > > Test - TCM01-GPLS-T-01, CP_T_MessageAudit
 
-> Migration Database: RDM-D-001 , MHIP_Data_Migration
+> > Prod - PCM02-LS-P_02, INT_P_MessageAudit
 
-> Destination DB: AWS RDS databases
+
+> **Migration Database**: RDM-D-001 , MHIP_Data_Migration
+
+
+> **Destination DB**: AWS RDS databases
 
 > > Dev - patientdemographic-d-database.cxmrw3ivvhop.ap-southeast-2.rds.amazonaws.com, PatientDemographicService.App
 
