@@ -47,7 +47,9 @@ Route Folders
 ### Migration to AWS
 1. Set batch for the records that needs to be migrated.
 
-`Ex: UPDATE Patient set batch = 100 where IsProcessed = 0 and IsLatestVersion = 1`
+`Ex: UPDATE Patient set batch = 100 where IsProcessed = 0 and IsLatestVersion = 1`         
+`Ex2: update Patient set Batch = 100, IsProcessed = 0, IsMigrated = 0, ProcessedDate = null, MigrationMessage = null
+where Id in ( select top 10 id from Patient where IsLatestVersion = 1 order by DateCreated desc)`
 
 2. Set batch in the stored procedure - MHIP_Data_Migration, [usp_Patient_GetByBatch]
 ![image](https://user-images.githubusercontent.com/99846475/172756835-9ad0f92c-ff9d-4d3e-b17c-a2986d4899d1.png)
