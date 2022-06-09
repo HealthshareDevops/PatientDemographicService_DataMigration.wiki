@@ -1,0 +1,60 @@
+### Databases
+>  Source Database: Message Audit Database 
+> > Dev - SQL-D-001, MCP_MessageAudit_D
+
+> > Test - TCM01-GPLS-T-01, CP_T_MessageAudit
+
+> Migration Database: RDM-D-001 , MHIP_Data_Migration
+
+> Destination DB: AWS RDS databases
+
+> > Dev - patientdemographic-d-database.cxmrw3ivvhop.ap-southeast-2.rds.amazonaws.com, PatientDemographicService.App
+
+> > Test , PatientDemographicService.App
+
+### Rhapsody Routes: RDM-D-001 
+
+Open up Rhapsody IDE on the server
+
+Route Folders 
+
+![image](https://user-images.githubusercontent.com/99846475/172753993-a0933ee1-82b8-43e8-98b4-616a8766e39c.png)
+
+### Extraction from MAD
+1. Set DHB Property - the value in the DHB property determines which messages to read from MAD. Change it to other DHBs if you want to process other DHB messages.
+  
+![image](https://user-images.githubusercontent.com/99846475/172754578-8adcbc15-08ff-47fc-9c4b-1d96969bf379.png)
+
+2. Update the pointer of the last read message - Migration DB keeps a record of the last read message Id. The route will only process any message that is received after the last processed message Id. This value can be updated by running an update command on the migration database table. 
+
+![image](https://user-images.githubusercontent.com/99846475/172755166-0c1402d3-1d64-4d44-91bb-7f9d3ee2dc7d.png)
+
+3. Start the routes and comm points,  - The below routes and comm points needs to be started. The timer has to be started at last.
+ 
+![image](https://user-images.githubusercontent.com/99846475/172756147-48759580-e85a-4b5d-a220-405cd9510cc3.png)
+
+![image](https://user-images.githubusercontent.com/99846475/172756177-592ded72-3541-46d9-a7b1-b42b3d6afc13.png)
+
+4. The route will process the message , extract the information and store it in [MHIP_Data_Migration].[dbo].[Patient] table.
+
+5. Each message will have a corresponding entry in the patient table. If the same patient information is received in a later HL7 message, the previous rows will be marked as 'processed' and will be excluded from the migration. This will be marked as not the latest version. 
+ 
+![image](https://user-images.githubusercontent.com/99846475/172755602-bdcb96ff-edc2-4e1b-97ad-243ffc0f4e40.png)
+
+6. Repeat the process for each DHB. 
+7. Once the extraction is complete, stop the timer. 
+
+### Migration to AWS
+1. Set batch for the records that needs to be migrated.
+
+`Ex: UPDATE Patient set batch = 100 where IsProcessed = 0 and IsLatestVersion = 1`
+
+2. Set batch in the stored procedure - MHIP_Data_Migration, [usp_Patient_GetByBatch]
+![image](https://user-images.githubusercontent.com/99846475/172756835-9ad0f92c-ff9d-4d3e-b17c-a2986d4899d1.png)
+
+3. Start the routes and comm points,  - The below routes and comm points needs to be started. The timer has to be started at last.
+
+![image](https://user-images.githubusercontent.com/99846475/172756928-6e9ce1f1-384f-4478-b588-7d68c60eadae.png)
+![image](https://user-images.githubusercontent.com/99846475/172756985-effebbc7-796e-419f-8ade-abdec768116e.png)
+
+
