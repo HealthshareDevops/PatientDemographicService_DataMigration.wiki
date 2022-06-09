@@ -14,7 +14,9 @@
 
 > > Dev - patientdemographic-d-database.cxmrw3ivvhop.ap-southeast-2.rds.amazonaws.com, PatientDemographicService.App
 
-> > Test , PatientDemographicService.App
+> > Test , patientdemographic-t-database.crlacdg5gp2a.ap-southeast-2.rds.amazonaws.com, PatientDemographicService.App
+
+>> Prod , patientdemographic-p-database.cxbceiohr3nh.ap-southeast-2.rds.amazonaws.com, PatientDemographicService.App
 
 ### Rhapsody Routes: RDM-D-001 
 
