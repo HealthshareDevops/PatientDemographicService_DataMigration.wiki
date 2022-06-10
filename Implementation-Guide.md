@@ -50,6 +50,14 @@ Route Folders
 6. Repeat the process for each DHB. 
 7. Once the extraction is complete, stop the timer. 
 
+
+### Change destination
+
+1. Update TMT Interop ->Patient service Rest client to point to appropriate destination server.
+![image](https://user-images.githubusercontent.com/99846475/172999674-5fc89d9d-844e-401b-9eb3-e1083cf8fc95.png)
+
+
+
 ### Migration to AWS
 1. Set batch for the records that needs to be migrated.
 
@@ -64,5 +72,3 @@ where Id in ( select top 10 id from Patient where IsLatestVersion = 1 order by D
 
 ![image](https://user-images.githubusercontent.com/99846475/172756928-6e9ce1f1-384f-4478-b588-7d68c60eadae.png)
 ![image](https://user-images.githubusercontent.com/99846475/172756985-effebbc7-796e-419f-8ade-abdec768116e.png)
-
-
