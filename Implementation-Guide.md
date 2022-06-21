@@ -31,24 +31,39 @@ Route Folders
   
 ![image](https://user-images.githubusercontent.com/99846475/172754578-8adcbc15-08ff-47fc-9c4b-1d96969bf379.png)
 
-2. Update the pointer of the last read message - Migration DB keeps a record of the last read message Id. The route will only process any message that is received after the last processed message Id. This value can be updated by running an update command on the migration database table. 
+2. Update MAD database details if necessary
+
+![image](https://user-images.githubusercontent.com/99846475/174912767-74ad11be-b1a6-4dd3-a14d-bd86a822e8fe.png)
+
+![image](https://user-images.githubusercontent.com/99846475/174912319-09685606-6349-408e-bbf0-89240d4d505a.png)
+
+3. Update staging database(MHIP_Data_Migration) details if necessary. Recommend using a new DB for each environment. 
+
+![image](https://user-images.githubusercontent.com/99846475/174912687-44bb6f94-f309-483b-bbc5-12b3ae027282.png)
+
+![image](https://user-images.githubusercontent.com/99846475/174912881-5e132ec5-9ca2-4217-a0b7-672ae2fda5b1.png)
+
+![image](https://user-images.githubusercontent.com/99846475/174912956-65857ed4-bd1e-4e0a-abb8-a35bc09cfd38.png)
+
+
+4. Update the pointer of the last read message - Migration DB keeps a record of the last read message Id. The route will only process any message that is received after the last processed message Id. This value can be updated by running an update command on the migration database table. 
 
 ![image](https://user-images.githubusercontent.com/99846475/172755166-0c1402d3-1d64-4d44-91bb-7f9d3ee2dc7d.png)
 
-3. Start the routes and comm points,  - The below routes and comm points needs to be started. The timer has to be started at last.
+5. Start the routes and comm points,  - The below routes and comm points needs to be started. The timer has to be started at last.
  
 ![image](https://user-images.githubusercontent.com/99846475/172756147-48759580-e85a-4b5d-a220-405cd9510cc3.png)
 
 ![image](https://user-images.githubusercontent.com/99846475/172756177-592ded72-3541-46d9-a7b1-b42b3d6afc13.png)
 
-4. The route will process the message , extract the information and store it in [MHIP_Data_Migration].[dbo].[Patient] table.
+6. The route will process the message , extract the information and store it in [MHIP_Data_Migration].[dbo].[Patient] table.
 
-5. Each message will have a corresponding entry in the patient table. If the same patient information is received in a later HL7 message, the previous rows will be marked as 'processed' and will be excluded from the migration. This will be marked as not the latest version. 
+7. Each message will have a corresponding entry in the patient table. If the same patient information is received in a later HL7 message, the previous rows will be marked as 'processed' and will be excluded from the migration. This will be marked as not the latest version. 
  
 ![image](https://user-images.githubusercontent.com/99846475/172755602-bdcb96ff-edc2-4e1b-97ad-243ffc0f4e40.png)
 
-6. Repeat the process for each DHB. 
-7. Once the extraction is complete, stop the timer. 
+8. Repeat the process for each DHB. 
+9. Once the extraction is complete, stop the timer. 
 
 
 ### Change destination
