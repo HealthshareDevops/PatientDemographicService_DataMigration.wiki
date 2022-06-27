@@ -8,7 +8,7 @@
 
 
 > **Migration Database**: RDM-D-001 , MHIP_Data_Migration
-
+- Create new DBs as necessary using the [dacpac](https://healthsharenz.sharepoint.com/sites/PJ045RegionalHealthInteroperabilityPlatform/Shared%20Documents/Forms/AllItems.aspx?ga=1&id=%2Fsites%2FPJ045RegionalHealthInteroperabilityPlatform%2FShared%20Documents%2FGeneral%2FDelivery%2F03%5FBuild%2FDevelopment%2FData%20Migration&viewid=53bd07bc%2D15eb%2D4db9%2Da2de%2D460029da8780)
 
 > **Destination DB**: AWS RDS databases
 
