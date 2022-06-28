@@ -58,7 +58,7 @@ Route Folders
  
 ![image](https://user-images.githubusercontent.com/99846475/172756147-48759580-e85a-4b5d-a220-405cd9510cc3.png)
 
-![image](https://user-images.githubusercontent.com/99846475/172756177-592ded72-3541-46d9-a7b1-b42b3d6afc13.png)
+![image](https://user-images.githubusercontent.com/99846475/176100599-5cf5961e-11ae-45de-9eaa-00b6fe20ba87.png)
 
 6. The route will process the message , extract the information and store it in [MHIP_Data_Migration].[dbo].[Patient] table.
 
