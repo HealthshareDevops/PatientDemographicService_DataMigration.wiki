@@ -40,12 +40,14 @@ Route Folders
 ![image](https://user-images.githubusercontent.com/99846475/174912319-09685606-6349-408e-bbf0-89240d4d505a.png)
 
 3. Update staging database(MHIP_Data_Migration) details if necessary. Recommend using a new DB for each environment. 
+6 Places
 
 ![image](https://user-images.githubusercontent.com/99846475/174912687-44bb6f94-f309-483b-bbc5-12b3ae027282.png)
 
 ![image](https://user-images.githubusercontent.com/99846475/174912881-5e132ec5-9ca2-4217-a0b7-672ae2fda5b1.png)
 
 ![image](https://user-images.githubusercontent.com/99846475/174912956-65857ed4-bd1e-4e0a-abb8-a35bc09cfd38.png)
+![image](https://user-images.githubusercontent.com/99846475/176100206-dd558a14-aa20-4706-8732-2a50c02391b5.png)
 
 
 4. Update the pointer of the last read message - Migration DB keeps a record of the last read message Id. The route will only process any message that is received after the last processed message Id. This value can be updated by running an update command on the migration database table. 
