@@ -68,7 +68,7 @@ Route Folders
 
 8. Repeat the process for each DHB. 
 9. Once the extraction is complete, stop the timer. 
-10. Once all DHBs are complete run this stored proc in the MHIP_Data_MIgrastion DB. This will flag any duplicate NHIs from the patient table.
+10. Once all DHBs are complete, run this stored proc in the MHIP_Data_MIgrastion DB. This will flag any duplicate NHIs from the patient table.
 
 `EXEC usp_Patient_UpdateDuplicatesFinal` 
 
