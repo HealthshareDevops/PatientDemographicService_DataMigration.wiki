@@ -20,6 +20,11 @@
 
 >> Prod , patientdemographic-p-database.cxbceiohr3nh.ap-southeast-2.rds.amazonaws.com, PatientDemographicService.App
 
+## Pre-requisites: ## 
+
+![image](https://user-images.githubusercontent.com/99846475/176788802-d4d02083-dfea-4c7d-8636-52f427ca21a2.png)
+
+
 ### Rhapsody Routes: RDM-D-001 
 
 Open up Rhapsody IDE on the server
