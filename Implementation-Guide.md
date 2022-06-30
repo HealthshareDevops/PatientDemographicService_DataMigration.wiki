@@ -93,4 +93,4 @@ where Id in ( select top 10 id from Patient where IsLatestVersion = 1 order by D
 3. Start the routes and comm points,  - The below routes and comm points needs to be started. The timer has to be started at last.
 
 ![image](https://user-images.githubusercontent.com/99846475/172756928-6e9ce1f1-384f-4478-b588-7d68c60eadae.png)
-![image](https://user-images.githubusercontent.com/99846475/172756985-effebbc7-796e-419f-8ade-abdec768116e.png)
+![image](https://user-images.githubusercontent.com/99846475/176788512-c973b81f-5ff7-4937-bbf0-80d9a226b9e4.png)
