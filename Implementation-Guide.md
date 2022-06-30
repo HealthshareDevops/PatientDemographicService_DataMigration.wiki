@@ -80,8 +80,8 @@ Route Folders
 
 ### Change destination
 
-1. Update TMT Interop ->Patient service Rest client to point to appropriate destination server.
-![image](https://user-images.githubusercontent.com/99846475/172999674-5fc89d9d-844e-401b-9eb3-e1083cf8fc95.png)
+1. Update AWS Patient service Rest client to point to appropriate destination server.
+![image](https://user-images.githubusercontent.com/99846475/176793848-65012e64-aa7a-4580-983c-336989ef58d4.png)
 
 
 
