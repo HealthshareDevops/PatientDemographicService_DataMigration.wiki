@@ -25,3 +25,5 @@ To get Lambda logs , run aws cli command
 5. Search for any out of sequence messages in Lambda logs
 
  Error Key - > "Messge event date is earlier than existing one."
+
+   Search for the key word - > "Updating" - this would give all NHIs that's marked for updating.
