@@ -27,3 +27,6 @@ To get Lambda logs , run aws cli command
  Error Key - > "Messge event date is earlier than existing one."
 
    Search for the key word - > "Updating" - this would give all NHIs that's marked for updating.
+
+6. Search multiple values in notepad++
+![image](https://user-images.githubusercontent.com/99846475/177143482-323ec03a-1dae-4b5f-b172-79ec259673f1.png)
