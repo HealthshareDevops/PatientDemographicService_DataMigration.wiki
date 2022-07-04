@@ -13,4 +13,6 @@ where CreatedBy = 'Data Migration' or LastModifiedBy = 'Data Migration'`
   and NHI not in()`
 
 To get Lambda logs , run aws cli command
-`>>aws logs filter-log-events --profile 151076133459_DeveloperDevAccess --log-group-name "/aws/lambda/PatientDemographic-MessageLambda" --start-time 1656631688482 --end-time 1656643509662 > migr-logs.json`
+`>>aws logs filter-log-events --profile 151076133459_DeveloperDevAccess --log-group-name "/aws/lambda/PatientDemographic-MessageLambda" --start-time 1656631688482 --end-time 1656643509662> migr-logs.json`
+
+`>>aws logs filter-log-events --profile 151076133459_DeveloperDevAccess --log-group-name "/aws/lambda/PatientDemographic-MessageLambda" --start-time 1656631688482 --end-time 1656643509662 --filter-pattern "Message Body" > migr-logs.json`
