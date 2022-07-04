@@ -6,13 +6,22 @@ Reconciliation
 join Identifiers I on p.Id= I.PatientId
 where CreatedBy = 'Data Migration' or LastModifiedBy = 'Data Migration'`
 
-2. Now find the missing messages by runnning the bewlo in Data migration DB
+2. Now find the missing messages by runnning the below in Data migration DB
 
  `SELECT *
   FROM [MHIP_Data_Migration_TEST].[dbo].[Patient] where IsMigrated = 1
   and NHI not in()`
 
+3. Get Lambda logs
 To get Lambda logs , run aws cli command
 `>>aws logs filter-log-events --profile 151076133459_DeveloperDevAccess --log-group-name "/aws/lambda/PatientDemographic-MessageLambda" --start-time 1656631688482 --end-time 1656643509662> migr-logs.json`
 
 `>>aws logs filter-log-events --profile 151076133459_DeveloperDevAccess --log-group-name "/aws/lambda/PatientDemographic-MessageLambda" --start-time 1656631688482 --end-time 1656643509662 --filter-pattern "Message Body" > migr-logs.json`
+
+4. Search for any invalid NHIs in Lambda logs(MT - This may change due to NHI validation changes)
+
+ Error Key -> "create failure. (Nhi format should be valid"
+
+5. Search for any out of sequence messages in Lambda logs
+
+ Error Key - > "Messge event date is earlier than existing one."
