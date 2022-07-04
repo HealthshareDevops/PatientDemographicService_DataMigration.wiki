@@ -20,13 +20,16 @@ To get Lambda logs , run aws cli command
 
 4. Search for any invalid NHIs in Lambda logs(MT - This may change due to NHI validation changes)
 
- Error Key -> "create failure. (Nhi format should be valid"
+    Error Key -> "create failure. (Nhi format should be valid"
 
 5. Search for any out of sequence messages in Lambda logs
 
- Error Key - > "Messge event date is earlier than existing one."
+    Error Key - > "Messge event date is earlier than existing one."
 
-   Search for the key word - > "Updating" - this would give all NHIs that's marked for updating.
+    Search for the key word - > "Updating" - this would give all NHIs that's marked for updating.
 
-6. Search multiple values in notepad++
-![image](https://user-images.githubusercontent.com/99846475/177143482-323ec03a-1dae-4b5f-b172-79ec259673f1.png)
+6. Search remaining NHIs in the Lambda logs
+
+   To search multiple values in notepad++
+
+   ![image](https://user-images.githubusercontent.com/99846475/177143482-323ec03a-1dae-4b5f-b172-79ec259673f1.png)
