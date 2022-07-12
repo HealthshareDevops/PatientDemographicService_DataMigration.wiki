@@ -2,9 +2,10 @@ Reconciliation
 
 1. Get NHIs migrated to AWS database
 
-`select ''''+NHI+''',' from Patients P 
-join Identifiers I on p.Id= I.PatientId
-where CreatedBy = 'Data Migration' or LastModifiedBy = 'Data Migration'`
+`select ''''+NHI+''',', * from Patients P join Identifiers I on p.Id= I.PatientId
+where (CreatedBy = 'Data Migration' and CreatedDate> '2022-07-12')
+or (LastModifiedBy = 'Data Migration' and LastModifiedDate > '2022-07-12')
+order by NHI`
 
 2. Now find the missing messages by runnning the below in Data migration DB
 
