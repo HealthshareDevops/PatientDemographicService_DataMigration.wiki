@@ -24,6 +24,16 @@
 
 ![image](https://user-images.githubusercontent.com/99846475/176788802-d4d02083-dfea-4c7d-8636-52f427ca21a2.png)
 
+## Preparation
+### RDM-D-001 , MHIP_Data_Migration
+Make sure the following tables and stored procedure exists in the newly created Migration Database.
+
+![image](https://user-images.githubusercontent.com/99846475/196339306-33336e41-51dd-4020-bf99-a1223f77b1b3.png)
+
+
+Update configuration table with MessageIds to start with ( Get the messageIds from MAD DB)
+
+![image](https://user-images.githubusercontent.com/99846475/196339263-8f47cf4d-2fd1-4c5a-b561-c1a21e7af379.png)
 
 ### Rhapsody Routes: RDM-D-001 
 
