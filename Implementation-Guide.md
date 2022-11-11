@@ -116,7 +116,7 @@ where NHI in () and islatestversion = 1`
 ![image](https://user-images.githubusercontent.com/99846475/176788512-c973b81f-5ff7-4937-bbf0-80d9a226b9e4.png)
 
 
-UPDATE
+**# UPDATE**
 The MAD database read has been later modified to use PowerShell script instead of direct database component in Rhapsody
 ![image](https://user-images.githubusercontent.com/99846475/201263852-3a612184-d2ce-4f31-ad26-aa82a6463258.png)
 
