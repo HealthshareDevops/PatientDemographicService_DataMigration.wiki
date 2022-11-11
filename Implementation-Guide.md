@@ -117,7 +117,9 @@ where NHI in () and islatestversion = 1`
 
 
 **# UPDATE**
+
 The MAD database read has been later modified to use PowerShell script instead of direct database component in Rhapsody
+
 ![image](https://user-images.githubusercontent.com/99846475/201263852-3a612184-d2ce-4f31-ad26-aa82a6463258.png)
 
 
@@ -125,6 +127,7 @@ The powershell script is in RDM-D-001\D:\MHIP\MHIP Patient Migration\MHIPMessage
 
 ![image](https://user-images.githubusercontent.com/99846475/201263897-1684554c-d373-49c6-8394-2711e8d7404b.png)
 
-Update the below params to change the districts. 
+Update the below params to change the source.
+ 
 ![image](https://user-images.githubusercontent.com/99846475/201263615-de08ec36-173d-4a22-978a-f2a237c135ea.png)
 
